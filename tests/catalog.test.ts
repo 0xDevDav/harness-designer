@@ -555,8 +555,8 @@ describe("the templates in both languages", () => {
 describe("which tables are cavity tables", () => {
   it("is not the notes, the revisions or the wire list", () => {
     const tr = (key: string): string => (en as Record<string, string>)[key] ?? key;
-    expect(isCavityTable(notesTable(tr as never, 0, 0))).toBe(false);
-    expect(isCavityTable(revisionsTable(tr as never, 0, 0))).toBe(false);
+    expect(isCavityTable(notesTable(tr, 0, 0))).toBe(false);
+    expect(isCavityTable(revisionsTable(tr, 0, 0))).toBe(false);
     const wireList: Table = {
       id: "w",
       x: 0,
